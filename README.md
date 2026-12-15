@@ -1,5 +1,11 @@
 # Loan Default Risk Analysis
 
+**End-to-end loan default analysis: PostgreSQL (cleaning and analytics) → pandas (cross-check) → Power BI (dashboard)**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Cleaning_and_Analytics-336791?logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python_(pandas)-Cross--check-3776AB?logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-Dashboard-F2C811?logo=powerbi&logoColor=black)
+
 ## Problem statement
 Which types of borrowers are most likely to miss loan payments, and does the lender's loan grade actually separate safe borrowers from risky ones?
 
